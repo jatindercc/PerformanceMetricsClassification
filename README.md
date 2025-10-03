@@ -2,6 +2,7 @@
 
 This notebook provides an interactive introduction to **performance metrics used in evaluating classification models**. It is adapted from Aurélien Géron's Chapter 3 notebook under the Apache v2 License.
 
+
 ## Purpose
 
 The focus is on **evaluating classifiers**, not on training them. Students will explore key metrics used to assess classification performance, such as:
